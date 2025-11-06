@@ -1,0 +1,2 @@
+# web_texnologiya
+madrimova_laylo_web_texnologiya
